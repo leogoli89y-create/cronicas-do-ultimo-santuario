@@ -1,0 +1,7 @@
+{
+  "name": "Crônicas do Último Santuário",
+  "description": "Um jogo estilo arena survival roguelite com elementos de RPG, ondas de demônios e integração com Gemini AI para Lore.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
